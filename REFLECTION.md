@@ -41,3 +41,11 @@ According to the article, Jenkins provides extensive customization and supports 
 
 In comparison, GitHub Actions would be a more straightforward choice for projects with conventional development and deployment requirements. For example, my previous React and Express projects could benefit from GitHub Actions because their build and testing processes are relatively straightforward. However, for an organization managing complex legacy systems and specialized infrastructure, I believe Jenkins' customization and control could provide greater value despite its higher maintenance requirements.
 
+## 5. Personal Connection
+
+One example from my previous projects where CI/CD could have been useful is my Module 14 Secure Web Portal project. During development, I implemented user authentication and bookmark management features, including ownership protection to ensure that users could only access and modify their own bookmarks. I manually tested these functionalities using Postman with different user accounts and authentication tokens to verify that unauthorized access was prevented.
+
+For example, after creating a bookmark using one user's account, I tested whether another user could access or modify that bookmark. I had to perform these checks manually and examine the API responses to confirm that the ownership restrictions were working correctly.
+
+A CI/CD pipeline could automate these repetitive testing activities by running predefined tests whenever changes are pushed to GitHub. If a modification to the authentication middleware or bookmark routes accidentally affected ownership protection, the automated tests could identify the problem before the changes reached production. This would reduce manual testing effort, help prevent existing functionality from breaking, and improve the reliability of the application. Through this example, I can see how CI/CD automation could make the development process more efficient while helping maintain application security and quality.
+
