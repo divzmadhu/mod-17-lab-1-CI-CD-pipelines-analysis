@@ -52,3 +52,11 @@ A CI/CD pipeline could automate these repetitive testing activities by running p
 ## Conclusion
 
 Through this lab, I gained a better understanding of how CI/CD pipelines improve the software development and delivery process by automating repetitive tasks such as building, testing, and deploying applications. I learned that Continuous Integration helps identify problems early by validating code changes, while Continuous Deployment takes the process further by automatically releasing successfully tested changes to production. Comparing GitHub Actions, GitLab CI, and Jenkins also helped me understand that choosing a CI/CD tool depends on the team's existing development environment, budget, and customization requirements. For smaller projects that already use GitHub, GitHub Actions provides a convenient starting point for automation, while Jenkins may be more suitable for organizations with complex requirements. Reflecting on my previous projects, I can see how automating repetitive testing activities could reduce manual effort, prevent errors, and improve application reliability. I hope to apply these concepts in my future development projects.
+
+## References
+
+1. Alex Aslam. *GitHub Actions vs. GitLab CI vs. Jenkins: Which CI/CD Tool Fits Your Stack?* DEV Community, May 14, 2025.
+
+2. *DevOps CI/CD Explained in 100 Seconds.* YouTube.
+
+3. *CI/CD Tutorial using GitHub Actions.* YouTube.
