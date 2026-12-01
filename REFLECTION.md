@@ -10,3 +10,16 @@ This lab focuses on understanding the importance of Continuous Integration and C
 The most important business reason for adopting a CI/CD pipeline is to deliver reliable software more efficiently while reducing the time and effort spent on repetitive manual tasks. In a manual development process, developers have to perform several steps to build, test, and deploy an application. This not only slows down the release process but also increases the possibility of human errors. By automating these activities, a CI/CD pipeline helps teams identify problems earlier, maintain software quality, and deliver updates more consistently. It also allows developers to spend more time improving features rather than repeatedly performing deployment-related tasks.
 
 From my experience working on projects such as the Product API and Secure Web Portal, I understand how much manual effort goes into testing application functionality after making code changes. For example, after modifying an API route, I would manually use Postman to verify that the endpoint returned the expected response. An automated pipeline could run predefined tests whenever code is pushed to GitHub, helping identify issues before they reach production. This would make the development process more efficient and reduce the risk of introducing errors into an application used by customers.
+
+## 2. Continuous Integration vs. Continuous Deployment
+
+Continuous Integration (CI) and Continuous Deployment (CD) are two related stages of an automated software development workflow, but they serve different purposes.
+
+Continuous Integration focuses on regularly integrating code changes into a shared repository. Whenever developers push their changes, automated processes can build the application and run tests to identify errors or problems. This helps developers detect issues early rather than discovering them later during deployment.
+
+Continuous Deployment takes the process further by automatically releasing code changes to the production environment after they successfully pass the required build and testing stages. This reduces the need for developers to manually deploy every update and helps make new features and bug fixes available to users more quickly.
+
+The transition from Continuous Integration to Continuous Deployment happens after the code has successfully passed the required validation checks. CI ensures that the changes are properly integrated and tested, while CD takes the validated changes and deploys them to production.
+
+For example, in my REST Countries React project, I used GitHub to manage my source code and Vercel to deploy the application. If a CI/CD pipeline were configured, pushing a new change to GitHub could trigger an automated build and testing process. Once the checks passed, the updated application could be deployed automatically. This would reduce manual effort and help ensure that only changes that pass the required checks are released.
+
