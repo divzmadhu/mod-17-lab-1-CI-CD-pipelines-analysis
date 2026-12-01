@@ -23,3 +23,12 @@ The transition from Continuous Integration to Continuous Deployment happens afte
 
 For example, in my REST Countries React project, I used GitHub to manage my source code and Vercel to deploy the application. If a CI/CD pipeline were configured, pushing a new change to GitHub could trigger an automated build and testing process. Once the checks passed, the updated application could be deployed automatically. This would reduce manual effort and help ensure that only changes that pass the required checks are released.
 
+## 3. CI/CD Tool Comparison
+
+For a small, budget-conscious startup that already uses GitHub for source code management, I would recommend GitHub Actions. One important reason is its direct integration with GitHub repositories. According to the article, setting up GitHub Actions is relatively simple because developers only need to add a workflow file inside the `.github/workflows` directory. This allows the team to automate builds, tests, and deployments without introducing another platform or significantly changing its existing development workflow.
+
+Another reason is its cost-effectiveness. The article states that GitHub Actions offers 2,000 free Linux minutes per month, compared to GitLab CI's 400 free minutes. Although Jenkins is free to use, maintaining its servers, plugins, and infrastructure can introduce additional costs. For a startup trying to manage its expenses, GitHub Actions provides a practical option as long as its usage remains within the free allowance.
+
+The article also highlights the extensive GitHub Actions Marketplace, which provides access to thousands of reusable actions and third-party integrations. This can save development time because the team does not have to create every automation task from scratch.
+
+Based on my experience managing projects through GitHub, including my React application and Express API projects, I can relate to the convenience of keeping development activities within the same platform. GitHub Actions would allow me to automate repetitive tasks directly within these repositories. Overall, I believe it offers a suitable balance of simplicity, integration, and affordability for a small startup.
